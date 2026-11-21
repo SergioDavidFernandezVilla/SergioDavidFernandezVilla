@@ -1,196 +1,69 @@
-# 👋 Hi, I'm Sergio David Fernández Villa
+# Sergio David Fernandez Villa
 
-Backend-focused developer building practical, scalable systems with **Go**, **Clean Architecture**, **PostgreSQL**, **Docker**, and modern web technologies.
+**Systems Engineer · Real-time Graphics & Full-stack Developer**
 
-I'm currently focused on two main areas:
+Culiacán, Sinaloa, México · Available for freelance projects
 
-* Building **LoveShaders / GuideGameDev**, an educational SaaS for shaders, VFX, and game development.
-* Developing **Grand Blue**, an environmental data visualization and AI-oriented platform for marine data analysis.
-
-My long-term direction is to combine **backend engineering**, **data pipelines**, **AI/NLP**, and **simulation systems** to build software that is useful, technical, and production-oriented.
-
----
-
-## 🎯 Professional Profile
-
-* 🏗️ Backend developer focused on **Go**, modular architecture, and maintainable systems.
-* 🧪 Strong interest in **testing**, clean code, and robust API design.
-* 🐘 Experience working with **PostgreSQL**, Docker environments, migrations, and repository patterns.
-* 🔐 Building authentication systems with JWT, refresh tokens, password hashing, and middleware.
-* 🌊 Exploring data pipelines and environmental data processing for marine analysis.
-* 🧠 Long-term focus on **AI, NLP, LLMs, RAG, and intelligent systems**.
-* 💻 Solid foundation in full-stack web development.
+[![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-14a800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01d17254e1cb1840bf?mp_source=share)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-david-fern%C3%A1ndez-villa-6b86b328b/)
+[![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=flat&logo=gmail&logoColor=white)](mailto:sergiodavidfernandezdev@gmail.com)
 
 ---
 
-## 🧠 Tech Stack
+## About me
 
-### **Backend**
+I build full-stack applications, engines and real-time graphics tools with Go, PostgreSQL, React and GLSL — focused on performance, operational clarity and verifiable delivery.
 
-* Go
-* REST APIs
-* Clean Architecture
-* Repository / Service / Handler patterns
-* Middleware
-* JWT authentication
-* Refresh token rotation
-* Password hashing
-* Error handling and validation
-* Unit testing and integration testing
+I work across concurrent backends, real-time rendering and modern web development. I care about how an application behaves under real load, how it talks to the GPU, and how simple it is to operate in production. I start by isolating the technical bottleneck and the product goal before writing code, then ship tested, clean systems that are easy to run without unnecessary parts.
 
-### **Databases & Infrastructure**
+## What I can help with
 
-* PostgreSQL
-* Docker / Docker Compose
-* Database migrations
-* Testcontainers
-* Environment configuration
-* Git and GitHub
+- **Backend & data** — APIs and services in Go with PostgreSQL, background job queues and object storage.
+- **Frontend** — production React / Next.js apps in TypeScript with accessible, responsive UI.
+- **Real-time graphics** — WebGL2, OpenGL, GLSL and HLSL: procedural rendering, shaders and GPU pipelines.
+- **AI/RAG systems** — Retrieval-Augmented Generation APIs with hybrid search, re-ranking, streaming and observability.
 
-### **Frontend**
+## Tech stack
 
-* React
-* Vite
-* TypeScript
-* HTML / CSS
-* Tailwind CSS
+| Backend & Data | Frontend & 3D | Systems & Tooling |
+| --- | --- | --- |
+| Go, chi/v5, pgx/v5 | TypeScript, React 19 | Rust, C, OpenGL |
+| PostgreSQL 16, River | Next.js, Tailwind CSS v4 | HLSL, Docker |
+| Cloudflare R2 | three.js, React Three Fiber, GLSL | Linux / Debian 12 |
+| Python, FastAPI, FAISS | | |
 
-### **Data & AI Direction**
+## Featured projects
 
-* Python for data processing
-* Pandas / Xarray basics
-* Environmental datasets
-* Data ingestion pipelines
-* Future focus: NLP, RAG, embeddings, LLM systems, and ML evaluation
+### LoveShaders — SaaS shader editor *(in active development)*
+Platform and hub for graphics programmers with a live GLSL editor, social feed and marketplace.
+Separated the WebGL2 editor and preview on the client with Monaco Editor, offloaded heavy work to River-backed queues with Cloudflare R2 storage, and structured persistence in PostgreSQL 16 with Go.
+`Go` · `chi/v5` · `pgx/v5` · `PostgreSQL 16` · `River` · `Cloudflare R2` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Monaco Editor`
 
----
+### PixAssis RAG API — production-ready retrieval
+Retrieval-Augmented Generation system with hybrid search, a cross-encoder re-ranker, real-time streaming responses, optional OAuth, rate limiting and Prometheus/Grafana-ready metrics. Includes an admin CLI for dataset ingestion (PDFs, web crawling) without redeploying.
+`Python` · `FastAPI` · `FAISS` · `Cross-Encoder` · `OAuth` · `Prometheus / Grafana`
 
-## 🚀 Current Projects
+### Distance Fields & Raymarching — procedural rendering
+Raytraced scenes built on Signed Distance Functions, with soft shadows and ambient occlusion in real time.
+`GLSL` · `HLSL` · `WebGL2` · `SDF` · `Raymarching`
 
-### **LoveShaders / GuideGameDev**
+### Native OpenGL Pipeline — C & Rust *(completed)*
+Native window creation, OpenGL function loading, and triangle/shader rendering in C (GLFW + GLAD) and Rust (winit + glium), with explicit compile/link verification.
+`C` · `GLFW` · `GLAD` · `Rust` · `glium` · `winit` · `OpenGL`
 
-An educational SaaS focused on shaders, VFX, and practical game development learning.
+### Rust Multimedia CLI — batch automation *(completed)*
+Command-line tool in Rust that orchestrates yt-dlp and ffmpeg to download and convert audio/video in batches, validated on batches of 300+ MP3 files.
+`Rust` · `yt-dlp` · `ffmpeg` · `CLI`
 
-The goal is to build a platform where users can learn graphics programming, shader concepts, visual effects, and game-dev workflows in a structured way.
+## How I work
 
-Current backend work includes:
+1. **Diagnose** — scope requirements, performance targets, technical risks and delivery before implementation.
+2. **Implement** — build vertically with strict types, real queries or shaders, and continuous validation.
+3. **Verify** — check compilation, edge cases, frame smoothness and response times before delivery.
 
-* User registration and login
-* JWT authentication
-* Refresh token rotation
-* Logout and session invalidation
-* User profile endpoints
-* PostgreSQL persistence
-* Clean Architecture structure
-* Unit testing with mocks
-* Repository tests with Testcontainers
-* Docker-based local development
+## Contact
 
-**Tech Stack:** Go, PostgreSQL, Docker, JWT, Clean Architecture, Testcontainers
-
----
-
-### **Grand Blue**
-
-A platform focused on environmental marine data visualization and analysis.
-
-The MVP is oriented toward processing ocean-related datasets, visualizing regional marine data, and laying the foundation for future AI-based analysis.
-
-Current direction:
-
-* Marine data ingestion
-* NOAA / Copernicus-style dataset processing
-* Sea surface temperature visualization
-* Backend APIs for datasets, maps, and time series
-* Frontend dashboards for environmental data
-* Future AI modules for anomaly detection and prediction
-
-**Tech Stack:** Go, Python, PostgreSQL, React, Docker, environmental datasets
-
----
-
-## 🎯 What I'm Building
-
-* ✅ Backend systems with Go and Clean Architecture
-* ✅ Authentication flows with JWT and refresh tokens
-* ✅ PostgreSQL repositories with integration tests
-* ✅ Dockerized development environments
-* ✅ Educational SaaS architecture for game development learning
-* ✅ Environmental data pipelines for marine analysis
-* 🔄 Interactive dashboards for scientific/environmental data
-* 🔄 AI-assisted analysis modules
-* 🔄 NLP / LLM systems as part of my long-term specialization
-
----
-
-## 📈 Current Focus
-
-Right now, I'm deepening my skills in:
-
-* Go backend development
-* Clean Architecture
-* API design
-* Testing strategies
-* PostgreSQL and migrations
-* Docker-based workflows
-* Data ingestion pipelines
-* Scientific/environmental data processing
-* NLP, LLMs, RAG, and applied AI foundations
-
----
-
-## 🧠 Work Philosophy
-
-> I don't want to build random demos. I want to build systems that are structured, useful, testable, and capable of growing.
-
-My goal is to build software that is:
-
-* ✅ **Maintainable**: Clean structure, clear responsibilities, and readable code.
-* ✅ **Reliable**: Tested, validated, and designed with real use cases in mind.
-* ✅ **Scalable**: Built with architecture that can evolve over time.
-* ✅ **Useful**: Focused on solving practical problems, not just looking good.
-* ✅ **Technically serious**: Combining backend, data, AI, and long-term engineering depth.
-
----
-
-## 🧭 Long-Term Direction
-
-My long-term goal is to grow into an engineer capable of building advanced systems involving:
-
-* Backend infrastructure
-* AI and NLP systems
-* RAG and LLM-based applications
-* Graphics engines
-* Scientific simulations
-* Environmental and marine data analysis
-* Intelligent systems for prediction and decision support
-
-I'm especially interested in the intersection between **software engineering**, **AI**, **graphics**, and **scientific simulation**.
-
----
-
-## 📬 Contact
-
-* 📧 Email: [sergiodavidfernandezdev@gmail.com](mailto:sergiodavidfernandezdev@gmail.com)
-* 💼 LinkedIn: [Sergio David Fernández Villa](https://www.linkedin.com/in/sergio-david-fern%C3%A1ndez-villa-6b86b328b)
-* 🐙 GitHub: [SergioDavidFernandezVilla](https://github.com/SergioDavidFernandezVilla)
-
----
-
-## 🎯 Open to Opportunities
-
-I'm interested in opportunities related to:
-
-* **Backend Engineering**
-* **Go Backend Development**
-* **Full-Stack Development**
-* **AI-focused Backend Systems**
-* **Data Engineering foundations**
-* **NLP / LLM / RAG projects**
-* **Scientific or environmental software**
-
-I'm currently building the foundations to move toward more advanced AI, NLP, and simulation-based systems.
-
----
-
-⭐ **Tip:** Check out my pinned repositories to see my current backend, SaaS, and experimental projects.
+- **Upwork:** [upwork.com/freelancers/~01d17254e1cb1840bf](https://www.upwork.com/freelancers/~01d17254e1cb1840bf?mp_source=share)
+- **LinkedIn:** [Sergio David Fernández Villa](https://www.linkedin.com/in/sergio-david-fern%C3%A1ndez-villa-6b86b328b/)
+- **Email:** [sergiodavidfernandezdev@gmail.com](mailto:sergiodavidfernandezdev@gmail.com)
+- **GitHub:** [@SergioDavidFernandezVilla](https://github.com/SergioDavidFernandezVilla)
