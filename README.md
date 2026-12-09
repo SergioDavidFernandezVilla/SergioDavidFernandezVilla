@@ -51,7 +51,7 @@ Research-oriented PyTorch implementations exploring few-view 3D object reconstru
 Reference implementation for high-concurrency Stripe webhook ingestion using Go, PostgreSQL 16, and River. Guarantees idempotency with transaction-level advisory locks, dead-letter recovery, and reproducible concurrency load benchmarks.
 `Go` · `PostgreSQL 16` · `River` · `Stripe` · `Concurrency`
 
-### PixAssis — Production RAG API
+### [PixAssis](https://github.com/SergioDavidFernandezVilla/PixAssis---Production-Ready-RAG-API-with-Hybrid-Search---Metrics) — RAG API
 Retrieval-Augmented Generation system featuring PDF/web ingestion, two-stage semantic retrieval (FAISS vector search + Cross-Encoder re-ranking), streamed LLM responses, OAuth, rate limiting, async MongoDB persistence, an admin CLI, and observability metrics.
 `Python` · `FastAPI` · `FAISS` · `Cross-Encoder` · `MongoDB` · `OAuth`
 
