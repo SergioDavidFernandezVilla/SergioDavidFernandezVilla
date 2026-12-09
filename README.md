@@ -1,69 +1,67 @@
-# Sergio David Fernandez Villa
+# Sergio David Fernández Villa
 
-**Systems Engineer · Real-time Graphics & Full-stack Developer**
+**GPU Computing & Neural Graphics · Real-time Rendering & Full-stack Systems**
 
-Culiacán, Sinaloa, México · Available for freelance projects
+Culiacán, Sinaloa, México · Open to engineering roles, research internships & select freelance work
 
-[![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-14a800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01d17254e1cb1840bf?mp_source=share)
+[![Website](https://img.shields.io/badge/LoveShaders-loveshaders.com-ff4b4b?style=flat&logo=webgl&logoColor=white)](https://loveshaders.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-david-fern%C3%A1ndez-villa-6b86b328b/)
+[![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-14a800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01d17254e1cb1840bf?mp_source=share)
 [![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=flat&logo=gmail&logoColor=white)](mailto:sergiodavidfernandezdev@gmail.com)
 
 ---
 
 ## About me
 
-I build full-stack applications, engines and real-time graphics tools with Go, PostgreSQL, React and GLSL — focused on performance, operational clarity and verifiable delivery.
+I build real-time graphics engines, differentiable 3D pipelines, and concurrent full-stack systems. My work sits at the intersection of **low-level GPU programming** (Vulkan, WebGPU, GLSL/WGSL, Slang), **neural graphics** (Differentiable SDFs, PyTorch), and **production backend architecture** (Go, PostgreSQL).
 
-I work across concurrent backends, real-time rendering and modern web development. I care about how an application behaves under real load, how it talks to the GPU, and how simple it is to operate in production. I start by isolating the technical bottleneck and the product goal before writing code, then ship tested, clean systems that are easy to run without unnecessary parts.
+I care about how software behaves under real load, how cleanly it talks to the GPU, and how verifiable it is in production. Whether it is a headless Vulkan experimentation engine, a sphere-tracing reconstruction pipeline, or a distributed job queue, I focus on isolating the core bottleneck and shipping systems without unnecessary abstraction.
 
-## What I can help with
+## Focus areas
 
-- **Backend & data** — APIs and services in Go with PostgreSQL, background job queues and object storage.
-- **Frontend** — production React / Next.js apps in TypeScript with accessible, responsive UI.
-- **Real-time graphics** — WebGL2, OpenGL, GLSL and HLSL: procedural rendering, shaders and GPU pipelines.
-- **AI/RAG systems** — Retrieval-Augmented Generation APIs with hybrid search, re-ranking, streaming and observability.
+- **Real-time Graphics & Engines** — Vulkan 1.3 (C++20), WebGPU/WebGL2, GLSL, WGSL, Slang/SPIR-V, raymarching, and signed distance fields.
+- **Neural Graphics & Scientific Computing** — Differentiable SDFs, Eikonal regularization, GPU-accelerated sphere tracing, and PDE/fluid simulations in PyTorch.
+- **Concurrent Backends & Infrastructure** — High-throughput APIs in Go (`chi/v5`, `pgx/v5`), PostgreSQL 16, River job queues, Cloudflare R2, and Docker.
+- **Web & Desktop Tooling** — React 19, TypeScript, Next.js, Tauri, Monaco Editor, node-based graphs (`@xyflow/react`), and Three.js.
 
 ## Tech stack
 
-| Backend & Data | Frontend & 3D | Systems & Tooling |
-| --- | --- | --- |
-| Go, chi/v5, pgx/v5 | TypeScript, React 19 | Rust, C, OpenGL |
-| PostgreSQL 16, River | Next.js, Tailwind CSS v4 | HLSL, Docker |
-| Cloudflare R2 | three.js, React Three Fiber, GLSL | Linux / Debian 12 |
-| Python, FastAPI, FAISS | | |
+| Graphics & GPU | AI & Scientific Computing | Backend & Infra | Frontend & Desktop |
+| --- | --- | --- | --- |
+| C++20, Vulkan 1.3 (volk, VMA, SDL3) | PyTorch, NumPy | Go, chi/v5, pgx/v5 | TypeScript, React 19, Next.js |
+| GLSL, WGSL, HLSL, Slang / SPIR-V | Differentiable SDFs & MoE | PostgreSQL 16, River | Tailwind CSS v4, Tauri |
+| WebGPU, WebGL2, Three.js / R3F | Python, FastAPI, FAISS | Cloudflare R2, Caddy | Monaco Editor, @xyflow/react |
+| Rust (`wgpu`), Dear ImGui, Unity 6 | Cross-Encoder, Rerun | Docker, Linux | Zustand, TanStack Query |
 
 ## Featured projects
 
-### LoveShaders — SaaS shader editor *(in active development)*
-Platform and hub for graphics programmers with a live GLSL editor, social feed and marketplace.
-Separated the WebGL2 editor and preview on the client with Monaco Editor, offloaded heavy work to River-backed queues with Cloudflare R2 storage, and structured persistence in PostgreSQL 16 with Go.
-`Go` · `chi/v5` · `pgx/v5` · `PostgreSQL 16` · `River` · `Cloudflare R2` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Monaco Editor`
+### [LoveShaders](https://loveshaders.com/) — Real-time shader platform & desktop studio
+Full-stack web and Tauri desktop platform for WebGL2, WebGPU, and GLSL graphics programming. Features a Monaco-powered live editor, a node-based Shader Graph (`@xyflow/react`), a 3D glTF/GLB viewer, an asset marketplace, community challenges, and scientific computing modules. Backed by Go, PostgreSQL 16, River job queues, OAuth/OTP auth, and Cloudflare R2.
+`Go` · `PostgreSQL 16` · `River` · `Cloudflare R2` · `React 19` · `TypeScript` · `Tauri` · `WebGPU` · `WebGL2` · `GLSL`
 
-### PixAssis RAG API — production-ready retrieval
-Retrieval-Augmented Generation system with hybrid search, a cross-encoder re-ranker, real-time streaming responses, optional OAuth, rate limiting and Prometheus/Grafana-ready metrics. Includes an admin CLI for dataset ingestion (PDFs, web crawling) without redeploying.
-`Python` · `FastAPI` · `FAISS` · `Cross-Encoder` · `OAuth` · `Prometheus / Grafana`
+### virtualSandbox — Agent-first Vulkan 1.3 graphics engine
+Desktop GPU experimentation engine built in C++20 and Vulkan 1.3. Designed for both interactive work (Dear ImGui docking Project Hub) and automated agent workflows via a native C++20 MCP server (stdio/TCP). Supports declarative TOML manifests, Slang/SPIR-V compilation and reflection, persistent SSBOs, ping-pong textures, glTF 2.0 loading, and headless PNG/JSON reporting.
+`C++20` · `Vulkan 1.3` · `Slang` · `SPIR-V` · `SDL3` · `Dear ImGui` · `MCP`
 
-### Distance Fields & Raymarching — procedural rendering
-Raytraced scenes built on Signed Distance Functions, with soft shadows and ambient occlusion in real time.
-`GLSL` · `HLSL` · `WebGL2` · `SDF` · `Raymarching`
+### Neural Graphics & Differentiable SDFs — 3D reconstruction & mesh generation
+Research-oriented PyTorch implementations exploring few-view 3D object reconstruction using Differentiable Signed Distance Functions, Eikonal regularization, and GPU-accelerated sphere tracing. Includes **Mini-MeshGPT_MoE**, an experimental >1M-parameter hybrid 3D mesh generation model combining Mixture of Experts, Transformers, and SDF point-cloud conditioning.
+`PyTorch` · `Differentiable SDFs` · `Sphere Tracing` · `MoE` · `Transformers` · `Rerun`
 
-### Native OpenGL Pipeline — C & Rust *(completed)*
-Native window creation, OpenGL function loading, and triangle/shader rendering in C (GLFW + GLAD) and Rust (winit + glium), with explicit compile/link verification.
-`C` · `GLFW` · `GLAD` · `Rust` · `glium` · `winit` · `OpenGL`
+### stripe-webhook-guard — Idempotent payment processing in Go
+Reference implementation for high-concurrency Stripe webhook ingestion using Go, PostgreSQL 16, and River. Guarantees idempotency with transaction-level advisory locks, dead-letter recovery, and reproducible concurrency load benchmarks.
+`Go` · `PostgreSQL 16` · `River` · `Stripe` · `Concurrency`
 
-### Rust Multimedia CLI — batch automation *(completed)*
-Command-line tool in Rust that orchestrates yt-dlp and ffmpeg to download and convert audio/video in batches, validated on batches of 300+ MP3 files.
-`Rust` · `yt-dlp` · `ffmpeg` · `CLI`
+### PixAssis — Production RAG API
+Retrieval-Augmented Generation system featuring PDF/web ingestion, two-stage semantic retrieval (FAISS vector search + Cross-Encoder re-ranking), streamed LLM responses, OAuth, rate limiting, async MongoDB persistence, an admin CLI, and observability metrics.
+`Python` · `FastAPI` · `FAISS` · `Cross-Encoder` · `MongoDB` · `OAuth`
 
-## How I work
-
-1. **Diagnose** — scope requirements, performance targets, technical risks and delivery before implementation.
-2. **Implement** — build vertically with strict types, real queries or shaders, and continuous validation.
-3. **Verify** — check compilation, edge cases, frame smoothness and response times before delivery.
+### Su Majestad Glotona — 2.5D/3D physics-based game *(Google Play closed beta)*
+Top-down slime absorption game built in Unity 6 targeting Android and PC, featuring physics-driven mechanics and incremental progression.
+`Unity 6` · `C#` · `Android` · `Shaders`
 
 ## Contact
 
-- **Upwork:** [upwork.com/freelancers/~01d17254e1cb1840bf](https://www.upwork.com/freelancers/~01d17254e1cb1840bf?mp_source=share)
+- **Website:** [loveshaders.com](https://loveshaders.com/)
 - **LinkedIn:** [Sergio David Fernández Villa](https://www.linkedin.com/in/sergio-david-fern%C3%A1ndez-villa-6b86b328b/)
 - **Email:** [sergiodavidfernandezdev@gmail.com](mailto:sergiodavidfernandezdev@gmail.com)
 - **GitHub:** [@SergioDavidFernandezVilla](https://github.com/SergioDavidFernandezVilla)
