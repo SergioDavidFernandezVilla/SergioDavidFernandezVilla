@@ -1,6 +1,6 @@
 # Sergio David Fernández Villa
 
-**GPU Computing & Neural Graphics · Real-time Rendering & Full-stack Systems**
+**GPU Computing, Neural Graphics & Systems | C++20, Vulkan, PyTorch, WebGPU & Go | Founder @ LoveShaders**
 
 Culiacán, Sinaloa, México · Open to engineering roles, research internships & select freelance work
 
