@@ -39,7 +39,7 @@ I care about how software behaves under real load, how cleanly it talks to the G
 Full-stack web and Tauri desktop platform for WebGL2, WebGPU, and GLSL graphics programming. Features a Monaco-powered live editor, a node-based Shader Graph (`@xyflow/react`), a 3D glTF/GLB viewer, an asset marketplace, community challenges, and scientific computing modules. Backed by Go, PostgreSQL 16, River job queues, OAuth/OTP auth, and Cloudflare R2.
 `Go` · `PostgreSQL 16` · `River` · `Cloudflare R2` · `React 19` · `TypeScript` · `Tauri` · `WebGPU` · `WebGL2` · `GLSL`
 
-### [VirtualSandbox](https://github.com/SergioDavidFernandezVilla/virtual-sandbox) virtualSandbox — Agent-first Vulkan 1.3 graphics engine
+### [VirtualSandbox](https://github.com/SergioDavidFernandezVilla/virtual-sandbox) — Agent-first Vulkan 1.3 graphics engine
 Desktop GPU experimentation engine built in C++20 and Vulkan 1.3. Designed for both interactive work (Dear ImGui docking Project Hub) and automated agent workflows via a native C++20 MCP server (stdio/TCP). Supports declarative TOML manifests, Slang/SPIR-V compilation and reflection, persistent SSBOs, ping-pong textures, glTF 2.0 loading, and headless PNG/JSON reporting.
 `C++20` · `Vulkan 1.3` · `Slang` · `SPIR-V` · `SDL3` · `Dear ImGui` · `MCP`
 
