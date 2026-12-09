@@ -47,7 +47,7 @@ Desktop GPU experimentation engine built in C++20 and Vulkan 1.3. Designed for b
 Research-oriented PyTorch implementations exploring few-view 3D object reconstruction using Differentiable Signed Distance Functions, Eikonal regularization, and GPU-accelerated sphere tracing. Includes **Mini-MeshGPT_MoE**, an experimental >1M-parameter hybrid 3D mesh generation model combining Mixture of Experts, Transformers, and SDF point-cloud conditioning.
 `PyTorch` · `Differentiable SDFs` · `Sphere Tracing` · `MoE` · `Transformers` · `Rerun`
 
-### stripe-webhook-guard — Idempotent payment processing in Go
+### [Webhook Stripe](https://github.com/SergioDavidFernandezVilla/webhook-guard) — Idempotent payment processing in Go
 Reference implementation for high-concurrency Stripe webhook ingestion using Go, PostgreSQL 16, and River. Guarantees idempotency with transaction-level advisory locks, dead-letter recovery, and reproducible concurrency load benchmarks.
 `Go` · `PostgreSQL 16` · `River` · `Stripe` · `Concurrency`
 
