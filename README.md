@@ -1,6 +1,6 @@
 # Sergio David Fernández Villa
 
-**AI Systems, Concurrent Backends & GPU Computing | Go, Python, C++20, LangGraph, PostgreSQL & Vulkan | Founder @ LoveShaders**
+**AI Systems, Concurrent Backends & GPU Computing | Go, Python, C++20, LangGraph, PostgreSQL & Vulkan 1.3 | Founder @ LoveShaders**
 
 Culiacán, Sinaloa, México (UTC-7) · Open to AI/Backend engineering roles, research internships & select freelance work
 
@@ -13,25 +13,25 @@ Culiacán, Sinaloa, México (UTC-7) · Open to AI/Backend engineering roles, res
 
 ## About me
 
-I build **production AI agent systems**, **concurrent backend services**, and **real-time graphics engines**. My work spans stateful LLM workflows and evaluation harnesses (LangGraph, FastAPI, pgvector, LiteLLM, Langfuse), high-concurrency backend architecture (Go, PostgreSQL, Redis), and low-level GPU / neural graphics programming (C++20, Vulkan 1.3, WebGPU, PyTorch).
+I build **production AI agent systems**, **concurrent backend services**, and **GPU-native neural rendering engines**. My work spans stateful LLM workflows and evaluation harnesses (LangGraph, FastAPI, pgvector, LiteLLM, Langfuse), high-concurrency backend & cloud/IaC architecture (Go, PostgreSQL, Terraform, LocalStack, AWS/GCP/Azure), and low-level C++20/Vulkan 1.3 neural graphics runtimes.
 
-I care about how software behaves under real load, how cleanly it isolates failure modes, and how verifiable it is with reproducible benchmarks. Whether it is a crash-resilient HITL audit agent, an idempotent payment ledger, or a headless Vulkan runtime with MCP automation, I focus on isolating the core bottleneck and shipping systems backed by measurable evidence.
+I care about how software behaves under real load, how cleanly it isolates failure modes, and how verifiable it is with reproducible benchmarks. Whether it is a crash-resilient HITL audit agent, an idempotent payment ledger, or a 120 FPS neural 3D engine with MCP automation, I focus on isolating the core bottleneck and shipping systems backed by measurable evidence.
 
 ## Focus areas
 
-- **AI Agent Systems & Evals** — Stateful LangGraph workflows with crash-resilient Human-in-the-Loop (HITL) checkpointing, hybrid `pgvector`/lexical RAG, multi-model routing (LiteLLM), nested tracing (Langfuse), MCP servers, and frozen evaluation benchmarks.
-- **Concurrent Backends & Infrastructure** — High-concurrency APIs in Go (`chi/v5`, `pgx/v5`) and Python (`FastAPI`), PostgreSQL 16/17, Redis, River job queues, Cloudflare R2, Caddy, Docker, and real-service GitHub Actions CI.
-- **Real-time Graphics & Engines** — Vulkan 1.3 (C++20, Synchronization2, VMA), WebGPU/WebGL2, GLSL, WGSL, Slang/SPIR-V, raymarching, and signed distance fields.
-- **Neural Graphics & Tooling** — Differentiable SDFs, Eikonal regularization, GPU-accelerated sphere tracing, PyTorch simulations, plus React 19, TypeScript, Next.js, Astro, and Tauri desktop tooling.
+- **AI Agent Systems & Evals** — Stateful LangGraph workflows with crash-resilient Human-in-the-Loop (HITL) checkpointing, evidence-grounding pipelines, hybrid `pgvector`/lexical RAG, multi-model routing (LiteLLM), nested tracing (Langfuse), MCP servers, and frozen evaluation benchmarks.
+- **Concurrent Backends & Cloud/IaC** — High-concurrency APIs in Go (`chi/v5`, `pgx/v5`) and Python (`FastAPI`), PostgreSQL 16/17, SQLite (WAL), Redis, River job queues, Cloudflare R2, Terraform, LocalStack, AWS/GCP/Azure, and real-service GitHub Actions CI.
+- **Real-Time Graphics & GPU Computing** — Vulkan 1.3 (C++20, Dynamic Rendering, Synchronization2, Reverse-Z, VMA), Slang automatic differentiation, WebGPU/WebGL2, GLSL, FP16 vectorization, HDR PBR, IBL, and declarative Render Graphs.
+- **Neural Graphics & Tooling** — Differentiable & GPU-native Neural SDFs, Eikonal regularization, adaptive sphere tracing, PyTorch 3D reconstruction, plus React 19, TypeScript, Next.js 16, Tailwind CSS 4, Playwright, and Tauri desktop tooling.
 
 ## Tech stack
 
-| AI Systems & Evals | Backend & Infra | Graphics & GPU | Frontend & Desktop |
+| AI Systems & Evals | Backend & Cloud/IaC | Graphics & GPU | Frontend & Tools |
 | --- | --- | --- | --- |
-| Python 3.12, LangGraph, FastAPI | Go, chi/v5, pgx/v5 | C++20, Vulkan 1.3 (volk, VMA, SDL3) | TypeScript, React 19, Next.js, Astro |
-| LiteLLM, Langfuse, MCP | PostgreSQL 16/17, pgvector, Redis | GLSL, WGSL, HLSL, Slang / SPIR-V | Tailwind CSS v4, Tauri |
-| FastEmbed, FAISS, CrossEncoder | River, MongoDB, Cloudflare R2 | WebGPU, WebGL2, Three.js / R3F | Monaco Editor, @xyflow/react |
-| PyTorch, Differentiable SDFs, MoE | Docker, Caddy, Stripe, GitHub Actions | EnTT, Dear ImGui, ImGuizmo, Unity 6 | Zustand, TanStack Query |
+| Python 3.12, LangGraph, FastAPI | Go (chi/v5, pgx/v5), SQLite (WAL) | C++20, Vulkan 1.3 (SDL3, VMA) | TypeScript, React 19, Next.js 16 |
+| Pydantic v2, LiteLLM, Langfuse, MCP | PostgreSQL 16/17, pgvector, Redis | Slang, GLSL, WGSL, WebGPU/WebGL2 | Tailwind CSS 4, Astro, Tauri |
+| FastEmbed, FAISS, CrossEncoder | River, MongoDB, Cloudflare R2, Stripe | FP16 Vectorization, PBR, HDR, IBL | Playwright, Monaco Editor, `@xyflow/react` |
+| PyTorch, Neural SDFs, AutoDiff, MoE | AWS, GCP, Azure, Terraform, LocalStack | Render Graph, EnTT, RmlUi, Unity 6 | CMake, Ninja, CTest, OpenTelemetry |
 
 ## Featured projects
 
@@ -43,20 +43,27 @@ Full-stack web and Tauri desktop platform for WebGL2, WebGPU, and GLSL graphics 
 
 `Go` · `PostgreSQL 16` · `River` · `Cloudflare R2` · `Stripe` · `React 19` · `TypeScript` · `Tauri` · `WebGPU` · `WebGL2` · `GLSL`
 
+### [virtualSandbox](https://github.com/SergioDavidFernandezVilla/virtual-sandbox) — Real-Time Vulkan 1.3 & GPU-Native Neural Rendering Engine
+Modular Vulkan 1.3 rendering engine and native ECS desktop editor built in C++20, featuring Reverse-Z HDR PBR, directional shadows, IBL, a declarative Render Graph, and GPU-native 2D/3D Neural SDF training/inference using Slang automatic differentiation and Adam optimization.
+- **20.7× Neural Rendering Speedup:** Achieved **`5.81 → 120.35 FPS`** headless 720p (`6.61 → 65.84 FPS` in-editor with selection) on integrated AMD Radeon 780M graphics via vectorized FP16 inference, aligned UBOs, double-angle Fourier recurrence, adaptive sphere tracing, and single-pass selection masks (`96.1%` Forward time reduction; `99.83%` overlay reduction).
+- **Fidelity, Footprint & MCP Automation:** Preserved visual fidelity at **`53.39 dB` PSNR** and **`99.73%` silhouette accuracy** with a `4.43 KB` model in a `36 MiB` headless (`100 MiB` editor) VRAM footprint; includes an EnTT/RmlUi editor and a 15-tool JSON-RPC 2.0 MCP server (`4,200` concurrent loopback responses with `0` errors; `55/55` CTest suites and `0` Vulkan SyncVal errors).
+
+`C++20` · `Vulkan 1.3` · `Slang` · `GLSL` · `EnTT` · `SDL3` · `RmlUi` · `CMake` · `MCP (JSON-RPC 2.0)`
+
 ### [pr-sql-auditor](https://github.com/SergioDavidFernandezVilla/pr-sql-auditor) — Stateful HITL PR & PostgreSQL migration auditor with Evals
 Production-oriented LangGraph agent auditing Git pull requests and PostgreSQL migrations via isolated database dry-runs, hybrid RAG, crash-resilient human approval gates, and a frozen 50-case evaluation suite.
 - **Benchmarks & Evals:** Outperformed a strong-LLM baseline (`88.5%` micro-F1, `$0.46 / 100 PRs`) across 50 SHA-256-frozen cases, reaching **`90.0–94.7%` micro-F1** and up to **`98%` block accuracy** at **`76–79%` lower cost** (`$0.09–$0.11 / 100 PRs`) by pairing a fast model with deterministic PostgreSQL dry-runs and hybrid `pgvector`/lexical RAG (`384d` FastEmbed).
 - **Isolated SQL Sandbox & HITL Recovery:** Executed migrations inside a network-isolated PostgreSQL 16 sandbox (restricted role, ephemeral schemas, `2s` lock / `5s` statement timeouts, autocommit cleanup for `CONCURRENTLY`), matching **`28/28` SQL outcomes** with `0` residual schemas; resumes interrupted reviews across restarts via `AsyncPostgresSaver`, transactional advisory locks (`HTTP 409` duplicate guard), and FastAPI SSE (`Last-Event-ID` reconciliation).
-- **Caching, Tracing & CI:** Cut paired re-audit p95 latency by **`99.97%` (`14.7 s → 4.8 ms`)** across 10 Redis warm-cache hits (`0` LLM calls), with nested LiteLLM + Langfuse cost/latency tracing (payload capture disabled by default) and real-service GitHub Actions CI.
+- **Caching, Tracing & CI:** Cut paired re-audit p95 latency by **`99.97%` (`14.7 s → 4.8 ms`)** across 10 Redis warm-cache hits (`0` LLM calls), with nested LiteLLM + Langfuse cost/latency tracing and real-service GitHub Actions CI.
 
 `Python 3.12` · `LangGraph` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Redis` · `FastEmbed` · `LiteLLM` · `Langfuse` · `Docker` · `GitHub Actions`
 
-### [virtualSandbox](https://github.com/SergioDavidFernandezVilla/virtual-sandbox) — Agent-first Vulkan 1.3 runtime & ECS editor
-Declarative GPU experimentation engine and desktop editor built in C++20 and Vulkan 1.3 (Synchronization2, VMA, SPIRV-Reflect, SDL3, Dear ImGui, EnTT).
-- **MCP Automation:** Native C++20 MCP server exposing 8 JSON-RPC 2.0 tools over stdio and TCP loopback with a synchronized command queue dispatching mutations to the main thread (`4,200` concurrent loopback responses verified with `0` errors/timeouts; `1.514 ms p95` idle across 16 clients).
-- **Declarative GPU & ECS:** TOML-defined pipelines across 6 experiments (10 compute, 2 graphics passes) with fault-tolerant hot reload, measuring `0.466–0.491 ms p95` GPU pass times over 300 headless 720p frames with Vulkan validation enabled; includes an EnTT editor with stable IDs, ray picking, glTF 2.0 loading, and transactional batch Undo/Redo (`CommandBus`).
+### [Search Chamba](https://github.com/SergioDavidFernandezVilla/search-chamba) — Evidence-Grounded AI Job Assessment & Document Pipeline
+Async human-in-the-loop LLM ingestion, evidence verification, and application workflow platform.
+- **Ingestion & Evidence Grounding:** Async pipeline (`httpx` + `asyncio` with per-host locks, semaphores, and retry/backoff) ingesting 200 active company boards across 8 ATS/feed integrations with deterministic pre-filters and privacy allowlists; pairs a 40-endpoint FastAPI + 17-table SQLite (WAL) backend (`HTTP 409` OCC, SHA-256 PDF snapshots) with an anti-hallucination engine blocking fabricated metrics across bilingual (EN/ES) drafts and 1-page LaTeX PDFs (`pypdf` audited).
+- **Review Workspace & Testing:** 6-view Next.js 16 / TypeScript workspace featuring a skill-gap simulator, bilingual interview rehearsal, and SQL funnel analytics with 95% Wilson intervals (`0.176 ms` median / `0.297 ms` p95 over 500 local runs), verified by 150 automated tests (126 Python, 24 Node.js) and packaged as a zero-credential Docker demo.
 
-`C++20` · `Vulkan 1.3` · `Slang` · `SPIR-V` · `EnTT` · `SDL3` · `Dear ImGui` · `MCP`
+`Python 3.12` · `FastAPI` · `Pydantic v2` · `SQLite (WAL)` · `DeepSeek API` · `Next.js 16` · `React 19` · `TypeScript` · `Playwright` · `Docker`
 
 ### [webhook-guard](https://github.com/SergioDavidFernandezVilla/webhook-guard) — Idempotent payment webhook processor & ledger in Go
 Go service for ingesting payment webhooks into an append-only ledger with strict ordering, replay protection, and gateway reconciliation, paired with a read-only Astro/Caddy observability dashboard.
@@ -85,5 +92,6 @@ Top-down slime absorption game built in Unity 6 (URP) targeting Android and PC, 
 
 - **Website:** [loveshaders.com](https://loveshaders.com/)
 - **LinkedIn:** [Sergio David Fernández Villa](https://www.linkedin.com/in/sergio-david-fern%C3%A1ndez-villa-6b86b328b/)
+- **Upwork:** [Top Rated / Freelance Profile](https://www.upwork.com/freelancers/~01d17254e1cb1840bf?mp_source=share)
 - **Email:** [sergio.david.fernandez.dev@gmail.com](mailto:sergio.david.fernandez.dev@gmail.com)
 - **GitHub:** [@SergioDavidFernandezVilla](https://github.com/SergioDavidFernandezVilla)
