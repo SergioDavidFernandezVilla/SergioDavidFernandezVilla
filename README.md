@@ -20,7 +20,7 @@ I care about how software behaves under real load, how cleanly it isolates failu
 ## Focus areas
 
 - **AI Agent Systems & Evals** — Stateful LangGraph workflows with crash-resilient Human-in-the-Loop (HITL) checkpointing, evidence-grounding pipelines, hybrid `pgvector`/lexical RAG, multi-model routing (LiteLLM), nested tracing (Langfuse), MCP servers, and frozen evaluation benchmarks.
-- **Concurrent Backends & Cloud/IaC** — High-concurrency APIs in Go (`chi/v5`, `pgx/v5`) and Python (`FastAPI`), PostgreSQL 16/17, SQLite (WAL), Redis, River job queues, Cloudflare R2, Terraform, LocalStack, AWS/GCP/Azure, and real-service GitHub Actions CI.
+- **Concurrent Backends & Cloud/IaC** — High-concurrency APIs in Go (`chi/v5`, `pgx/v5`), Java 21 (`Spring Boot`), and Python (`FastAPI`), PostgreSQL 16/17, SQLite (WAL), Redis, Kafka, River job queues, Cloudflare R2, Docker, Kubernetes (Kind lab), Terraform, LocalStack, AWS/GCP/Azure, and real-service GitHub Actions CI/CD.
 - **Real-Time Graphics & GPU Computing** — Vulkan 1.3 (C++20, Dynamic Rendering, Synchronization2, Reverse-Z, VMA), Slang automatic differentiation, WebGPU/WebGL2, GLSL, FP16 vectorization, HDR PBR, IBL, and declarative Render Graphs.
 - **Neural Graphics & Tooling** — Differentiable & GPU-native Neural SDFs, Eikonal regularization, adaptive sphere tracing, PyTorch 3D reconstruction, plus React 19, TypeScript, Next.js 16, Tailwind CSS 4, Playwright, and Tauri desktop tooling.
 
@@ -28,10 +28,10 @@ I care about how software behaves under real load, how cleanly it isolates failu
 
 | AI Systems & Evals | Backend & Cloud/IaC | Graphics & GPU | Frontend & Tools |
 | --- | --- | --- | --- |
-| Python 3.12, LangGraph, FastAPI | Go (chi/v5, pgx/v5), SQLite (WAL) | C++20, Vulkan 1.3 (SDL3, VMA) | TypeScript, React 19, Next.js 16 |
-| Pydantic v2, LiteLLM, Langfuse, MCP | PostgreSQL 16/17, pgvector, Redis | Slang, GLSL, WGSL, WebGPU/WebGL2 | Tailwind CSS 4, Astro, Tauri |
-| FastEmbed, FAISS, CrossEncoder | River, MongoDB, Cloudflare R2, Stripe | FP16 Vectorization, PBR, HDR, IBL | Playwright, Monaco Editor, `@xyflow/react` |
-| PyTorch, Neural SDFs, AutoDiff, MoE | AWS, GCP, Azure, Terraform, LocalStack | Render Graph, EnTT, RmlUi, Unity 6 | CMake, Ninja, CTest, OpenTelemetry |
+| Python 3.12, LangGraph, FastAPI | Go (chi/v5, pgx/v5), Java 21, Spring Boot | C++20, Vulkan 1.3 (SDL3, VMA) | TypeScript, React 19, Next.js 16 |
+| Pydantic v2, LiteLLM, Langfuse, MCP | PostgreSQL 16/17, SQLite (WAL), pgvector, Redis | Slang, GLSL, WGSL, WebGPU/WebGL2 | Tailwind CSS 4, Astro, Tauri |
+| FastEmbed, FAISS, CrossEncoder | Kafka, River, MongoDB, Cloudflare R2, Stripe | FP16 Vectorization, PBR, HDR, IBL | Playwright, Monaco Editor, `@xyflow/react` |
+| PyTorch, Neural SDFs, AutoDiff, MoE | Docker, Kubernetes (Kind), Terraform, LocalStack, AWS/GCP/Azure | Render Graph, EnTT, RmlUi, Unity 6 | CMake, Ninja, CTest, OpenTelemetry |
 
 ## Featured projects
 
@@ -65,12 +65,13 @@ Async human-in-the-loop LLM ingestion, evidence verification, and application wo
 
 `Python 3.12` · `FastAPI` · `Pydantic v2` · `SQLite (WAL)` · `DeepSeek API` · `Next.js 16` · `React 19` · `TypeScript` · `Playwright` · `Docker`
 
-### [webhook-guard](https://github.com/SergioDavidFernandezVilla/webhook-guard) — Idempotent payment webhook processor & ledger in Go
-Go service for ingesting payment webhooks into an append-only ledger with strict ordering, replay protection, and gateway reconciliation, paired with a read-only Astro/Caddy observability dashboard.
+### [webhook-guard](https://github.com/SergioDavidFernandezVilla/webhook-guard) — Idempotent payment webhook processor, ledger & orders outbox
+Go service for ingesting payment webhooks into an append-only ledger with strict ordering, replay protection, and gateway reconciliation, paired with a read-only Astro/Caddy observability dashboard and an internal Java 21 / Spring Boot orders outbox service.
 - **Transactional Guarantees:** Two-phase `TX1/TX2` pipeline verifying HMAC signatures over raw payloads (300s tolerance), persisting events once (`ON CONFLICT`) with transactional River enqueueing, per-charge locking, guarded state transitions, `late_events` quarantine, and a reconciliation CLI with SHA-256 export checksums.
 - **Guarded vs. Naive Benchmark:** Under 1,000 duplicate requests (500 logical events, concurrency 20), the guarded route returned `500` accepted / `500` duplicate `200`s with **`0` 5xx errors**, compared to **`500` 5xx errors** on the naive baseline; verified in CI against PostgreSQL 17.
+- **Orders Outbox & Recovery Lab:** Idempotent Java 21 / Spring Boot internal order API (`POST /orders`, `GET /orders/{id}`) with PostgreSQL transactional outbox (`FOR UPDATE SKIP LOCKED`) and Kafka batch consumer (`ON CONFLICT DO NOTHING`, at-least-once). Reduced median 2,000-order batch completion time by **`83.6%`** (`8.672 s → 1.422 s`) in local load tests and recovered **`200/200`** queued orders after Kafka shutdown and `SIGKILL`; validated two-replica Kubernetes pod replacement on Kind (`6.677 s`) and added an OIDC GitHub Actions CI/CD workflow targeting AWS ECR/EKS (live AWS deployment not tested).
 
-`Go` · `PostgreSQL 17` · `River` · `Astro` · `Caddy` · `Docker` · `GitHub Actions`
+`Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Kafka` · `River` · `Astro` · `Caddy` · `Docker` · `Kubernetes (Kind)` · `GitHub Actions`
 
 ### [PixAssis](https://github.com/SergioDavidFernandezVilla/PixAssis) — Two-stage dense RAG & streaming API
 FastAPI Retrieval-Augmented Generation service (15 endpoints, 10-command admin CLI) for PDF/web ingestion using 384-dim `all-MiniLM-L6-v2` embeddings, FAISS `IndexFlatL2`, configurable CrossEncoder reranking, async MongoDB (Motor) persistence, and a Next.js streaming UI with NextAuth OAuth sessions.
