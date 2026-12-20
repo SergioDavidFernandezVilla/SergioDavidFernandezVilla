@@ -76,6 +76,12 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 
 `Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Apache Kafka` · `River` · `Astro` · `Caddy` · `Docker` · `Kubernetes (kind, EKS)` · `AWS ECR` · `Terraform` · `Grafana k6` · `GitHub Actions`
 
+### [.NET Payments Ledger](https://github.com/SergioDavidFernandezVilla/dotnet-payments-ledger)
+
+Double-entry payment ledger with C#, ASP.NET Core, SQL Server and RabbitMQ.
+- Verified **3,000 balanced payments** in local k6 tests at a median **316 requests/s** and **120.33 ms HTTP p95** with 20 virtual users.
+- Recovered **200/200 queued payments in 7.55 s** after restarting RabbitMQ and the API. Verified one payment and one receipt after 1,000 repeated HTTP submissions and 100 additional RabbitMQ deliveries. [Method and raw results](https://github.com/SergioDavidFernandezVilla/dotnet-payments-ledger/blob/main/docs/benchmark.md).
+
 ### [Rust Search Lab](https://github.com/SergioDavidFernandezVilla/rust-search-lab) — Local document search API
 
 Rust REST API for document search with Tantivy and BM25.
