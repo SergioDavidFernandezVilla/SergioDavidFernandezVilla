@@ -28,9 +28,9 @@ I care about how software behaves under real load, how cleanly it isolates failu
 
 | AI Systems & Evals | Backend & Cloud/IaC | Graphics & GPU | Frontend & Tools |
 | --- | --- | --- | --- |
-| Python 3.12, LangGraph, FastAPI | Go (chi/v5, pgx/v5), Java 21, Spring Boot, Rust (Axum, Tantivy), Node.js | C++20, Vulkan 1.3 (SDL3, VMA) | TypeScript, React 19, React Native, Expo, Next.js 16 |
+| Python 3.12, LangGraph, FastAPI | Go (chi/v5, pgx/v5), Java 21, Spring Boot, Rust (Axum, Tantivy), Node.js, C# / ASP.NET Core | C++20, Vulkan 1.3 (SDL3, VMA) | TypeScript, React 19, React Native, Expo, Next.js 16 |
 | Pydantic v2, LiteLLM, Langfuse, MCP | PostgreSQL 16/17, SQLite (WAL), pgvector, Redis | Slang, GLSL, WGSL, WebGPU/WebGL2 | Tailwind CSS 4, Astro, Tauri |
-| FastEmbed, FAISS, CrossEncoder | Kafka, River, MongoDB, Cloudflare R2, Stripe | FP16 Vectorization, PBR, HDR, IBL | Playwright, Grafana k6, Monaco Editor, `@xyflow/react` |
+| FastEmbed, FAISS, CrossEncoder | Kafka, RabbitMQ, SQL Server, River, MongoDB, Cloudflare R2, Stripe | FP16 Vectorization, PBR, HDR, IBL | Playwright, Grafana k6, Monaco Editor, `@xyflow/react` |
 | PyTorch, Neural SDFs, AutoDiff, MoE | Docker, Kubernetes (Kind), Terraform, LocalStack, AWS/GCP/Azure | Render Graph, EnTT, RmlUi, Unity 6 | CMake, Ninja, CTest, OpenTelemetry |
 
 ## Featured projects
@@ -81,6 +81,8 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 Double-entry payment ledger with C#, ASP.NET Core, SQL Server and RabbitMQ.
 - Verified **3,000 balanced payments** in local k6 tests at a median **316 requests/s** and **120.33 ms HTTP p95** with 20 virtual users.
 - Recovered **200/200 queued payments in 7.55 s** after restarting RabbitMQ and the API. Verified one payment and one receipt after 1,000 repeated HTTP submissions and 100 additional RabbitMQ deliveries. [Method and raw results](https://github.com/SergioDavidFernandezVilla/dotnet-payments-ledger/blob/main/docs/benchmark.md).
+
+`C#` · `ASP.NET Core` · `.NET 11` · `SQL Server 2022` · `RabbitMQ 4.1` · `REST` · `Grafana k6` · `Docker Compose` · `GitHub Actions`
 
 ### [Rust Search Lab](https://github.com/SergioDavidFernandezVilla/rust-search-lab) — Local document search API
 
