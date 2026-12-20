@@ -77,6 +77,14 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 
 `Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Apache Kafka` · `River` · `React` · `TypeScript` · `Node.js` · `MongoDB` · `Vite` · `ESLint` · `Astro` · `Caddy` · `Docker` · `Kubernetes (kind, EKS)` · `AWS ECR` · `Terraform` · `Grafana k6` · `GitHub Actions`
 
+### [Support SLA Lab](https://github.com/SergioDavidFernandezVilla/support-sla-lab)
+
+Support portal with an incident queue, assignment, versioned edits and SLA breach history.
+- Measured **128.34 ms median HTTP p95** across three local Grafana k6 runs at 20 virtual users, with **5,400 HTTP requests** and zero HTTP errors.
+- Verified one ticket from **100 duplicate requests**, rejected **15 stale concurrent edits**, and recovered **50/50 overdue SLA jobs in 0.67 s** after restarting the worker. [Test method and raw results](https://github.com/SergioDavidFernandezVilla/support-sla-lab#local-results).
+
+`Python` · `Django` · `Django REST Framework` · `MySQL` · `Vue 3` · `TypeScript` · `Vite` · `Gunicorn` · `Caddy` · `Docker Compose` · `Grafana k6` · `GitHub Actions`
+
 ### [Payment Reconciliation Lab](https://github.com/SergioDavidFernandezVilla/payment-reconciliation-lab)
 
 Local batch reconciliation for synthetic orders and payments, with deterministic deduplication and an auditable Kafka offset window.
