@@ -28,9 +28,9 @@ I care about how software behaves under real load, how cleanly it isolates failu
 
 | AI Systems & Evals | Backend & Cloud/IaC | Graphics & GPU | Frontend & Tools |
 | --- | --- | --- | --- |
-| Python 3.12, LangGraph, FastAPI | Go (chi/v5, pgx/v5), Java 21, Spring Boot | C++20, Vulkan 1.3 (SDL3, VMA) | TypeScript, React 19, Next.js 16 |
+| Python 3.12, LangGraph, FastAPI | Go (chi/v5, pgx/v5), Java 21, Spring Boot, Rust (Axum, Tantivy), Node.js | C++20, Vulkan 1.3 (SDL3, VMA) | TypeScript, React 19, React Native, Expo, Next.js 16 |
 | Pydantic v2, LiteLLM, Langfuse, MCP | PostgreSQL 16/17, SQLite (WAL), pgvector, Redis | Slang, GLSL, WGSL, WebGPU/WebGL2 | Tailwind CSS 4, Astro, Tauri |
-| FastEmbed, FAISS, CrossEncoder | Kafka, River, MongoDB, Cloudflare R2, Stripe | FP16 Vectorization, PBR, HDR, IBL | Playwright, Monaco Editor, `@xyflow/react` |
+| FastEmbed, FAISS, CrossEncoder | Kafka, River, MongoDB, Cloudflare R2, Stripe | FP16 Vectorization, PBR, HDR, IBL | Playwright, Grafana k6, Monaco Editor, `@xyflow/react` |
 | PyTorch, Neural SDFs, AutoDiff, MoE | Docker, Kubernetes (Kind), Terraform, LocalStack, AWS/GCP/Azure | Render Graph, EnTT, RmlUi, Unity 6 | CMake, Ninja, CTest, OpenTelemetry |
 
 ## Featured projects
@@ -74,19 +74,23 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 - **AWS lab:** Provisioned EKS, EC2 worker nodes and ECR with Terraform. Recovered **200/200 orders in 29.77 s** after restarting Kafka and the Java service, observed **13.95 s** for Kubernetes pod replacement, and measured **265 HTTP requests/s** through a kubectl port-forward with 20 clients. Verified teardown after the tests. [AWS methodology and results](https://github.com/SergioDavidFernandezVilla/webhook-guard/blob/main/docs/orders-aws.md).
 - **Grafana k6:** Load-tested the orders API locally with 20 virtual users. Verified **6,000/6,000** distinct orders across three bursts at a median **1,719 requests/s** and recovered **200/200** queued orders in **21.89 s** after stopping Kafka and forcing Java to exit. [k6 benchmark and results](https://github.com/SergioDavidFernandezVilla/webhook-guard/blob/main/docs/orders-k6.md).
 
-`Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Kafka` · `River` · `Astro` · `Caddy` · `Docker` · `Kubernetes (Kind)` · `GitHub Actions`
+`Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Apache Kafka` · `River` · `Astro` · `Caddy` · `Docker` · `Kubernetes (kind, EKS)` · `AWS ECR` · `Terraform` · `Grafana k6` · `GitHub Actions`
 
-### [Rust Search Lab](https://github.com/SergioDavidFernandezVilla/rust-search-lab)
+### [Rust Search Lab](https://github.com/SergioDavidFernandezVilla/rust-search-lab) — Local document search API
 
 Rust REST API for document search with Tantivy and BM25.
 - Measured **0.874 nDCG@5** across 12 labeled synthetic queries and **1.004 ms median p95** across three local k6 runs at 20 virtual users.
 - Verified **5,001 indexed documents** and the latest acknowledged update across three forced process restarts. Median restart-to-verification took **511 ms**. [Benchmark method and raw results](https://github.com/SergioDavidFernandezVilla/rust-search-lab#local-benchmark)
 
-### [Incident Desk](https://github.com/SergioDavidFernandezVilla/incident-desk)
+`Rust` · `Axum` · `Tokio` · `Tantivy` · `BM25` · `REST` · `Grafana k6` · `Docker` · `GitHub Actions`
+
+### [Incident Desk](https://github.com/SergioDavidFernandezVilla/incident-desk) — Offline incident tracking
 
 Offline incident tracking with React Native, JavaScript, SQLite and a Node.js REST API.
 - Synced **200/200 queued incidents** in **3.64 s median** across three localhost integration runs. Replaying the same operation across **100 concurrent HTTP requests** yielded one record and **99 recognized replays**.
 - Verified version conflict resolution with two clients, retry after a lost HTTP response and persistence across an offline reload in Edge. Exported the Android bundle.
+
+`React Native` · `Expo` · `JavaScript` · `SQLite` · `Node.js` · `REST` · `Playwright`
 
 ### [PixAssis](https://github.com/SergioDavidFernandezVilla/PixAssis) — Two-stage dense RAG & streaming API
 FastAPI Retrieval-Augmented Generation service (15 endpoints, 10-command admin CLI) for PDF/web ingestion using 384-dim `all-MiniLM-L6-v2` embeddings, FAISS `IndexFlatL2`, configurable CrossEncoder reranking, async MongoDB (Motor) persistence, and a Next.js streaming UI with NextAuth OAuth sessions.
@@ -103,6 +107,16 @@ Research-oriented PyTorch implementations exploring few-view 3D object reconstru
 Top-down slime absorption game built in Unity 6 (URP) targeting Android and PC, featuring physics-driven mechanics, AI competitors, dynamic arena events, and incremental progression.
 
 `Unity 6` · `C#` · `Android` · `Shaders`
+
+## More projects
+
+| Project | Stack |
+| --- | --- |
+| [3D portfolio](https://github.com/SergioDavidFernandezVilla/portafolio) | Next.js, React, TypeScript, Three.js, React Three Fiber, Framer Motion |
+| [Spring Boot web application](https://github.com/SergioDavidFernandezVilla/PROYECTO-FINAL-SPRING-BOOT-WEB-CON-POSTGRES) | Java 17, Spring Boot, Spring Security, Spring Data JPA, Thymeleaf, PostgreSQL, Maven |
+| [Full-stack online store](https://github.com/SergioDavidFernandezVilla/Proyecto-1-CON-REACT-JS-Tienda_Online) | React, JavaScript, Node.js, Express, PostgreSQL |
+| [Next.js storefront practice](https://github.com/SergioDavidFernandezVilla/PROJECTO-TIENDA-NEXT-JS-FRONTEND-TYPESCRIPT) | Next.js, React, TypeScript, Mongoose, styled-components |
+| [Mini Messages](https://github.com/SergioDavidFernandezVilla/PROYECTO-MINi-MESSAGES-FLUTTER) | Flutter, Dart, Provider |
 
 ## Contact
 
