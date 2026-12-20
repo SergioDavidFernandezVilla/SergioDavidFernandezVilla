@@ -82,8 +82,9 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 Support portal with an incident queue, assignment, versioned edits and SLA breach history.
 - Measured **128.34 ms median HTTP p95** across three local Grafana k6 runs at 20 virtual users, with **5,400 HTTP requests** and zero HTTP errors.
 - Verified one ticket from **100 duplicate requests**, rejected **15 stale concurrent edits**, and recovered **50/50 overdue SLA jobs in 0.67 s** after restarting the worker. [Test method and raw results](https://github.com/SergioDavidFernandezVilla/support-sla-lab#local-results).
+- **Enterprise SSO:** Integrated Keycloak with a Node.js/TypeScript gateway for OIDC on Support Desk and SAML 2.0 on a separate viewer. Browser tests proved SSO in both directions and server-side role enforcement. Measured **181.93 ms browser login p95** over 30 fresh contexts and **8.77 s** to restore sign-in to both apps after restarting Keycloak. Vitest covers authorization policy. [SSO method and raw results](https://github.com/SergioDavidFernandezVilla/support-sla-lab/blob/main/docs/sso.md#local-results).
 
-`Python` · `Django` · `Django REST Framework` · `MySQL` · `Vue 3` · `TypeScript` · `Vite` · `Gunicorn` · `Caddy` · `Docker Compose` · `Grafana k6` · `GitHub Actions`
+`Python` · `Django` · `Django REST Framework` · `MySQL` · `Vue 3` · `TypeScript` · `Vite` · `Gunicorn` · `Caddy` · `Docker Compose` · `Grafana k6` · `Node.js` · `Keycloak` · `OpenID Connect (OIDC)` · `SAML 2.0` · `Vitest` · `Playwright` · `GitHub Actions`
 
 ### [Payment Reconciliation Lab](https://github.com/SergioDavidFernandezVilla/payment-reconciliation-lab)
 
