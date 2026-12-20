@@ -76,6 +76,12 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 
 `Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Kafka` · `River` · `Astro` · `Caddy` · `Docker` · `Kubernetes (Kind)` · `GitHub Actions`
 
+### Incident Desk
+
+Offline incident tracking with React Native, JavaScript, SQLite and a Node.js REST API.
+- Synced **200/200 queued incidents** in **3.64 s median** across three localhost integration runs. Replaying the same operation across **100 concurrent HTTP requests** yielded one record and **99 recognized replays**.
+- Verified version conflict resolution with two clients, retry after a lost HTTP response and persistence across an offline reload in Edge. Exported the Android bundle.
+
 ### [PixAssis](https://github.com/SergioDavidFernandezVilla/PixAssis) — Two-stage dense RAG & streaming API
 FastAPI Retrieval-Augmented Generation service (15 endpoints, 10-command admin CLI) for PDF/web ingestion using 384-dim `all-MiniLM-L6-v2` embeddings, FAISS `IndexFlatL2`, configurable CrossEncoder reranking, async MongoDB (Motor) persistence, and a Next.js streaming UI with NextAuth OAuth sessions.
 - **Measured Trade-offs:** Local evaluation across 40 ASGI requests and a pre-labeled query set showed CrossEncoder reranking raising **Recall@3** (`0.54 → 0.77`) and **MRR@3** (`0.58 → 0.85`), trading `16.38 ms` for `1.19 s` p95 time-to-first-chunk on CPU; offloading streaming retrieval to FastAPI's thread pool kept `/api/health` at `1.46 ms p95` under concurrent streams.
