@@ -77,6 +77,14 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 
 `Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Apache Kafka` · `River` · `React` · `TypeScript` · `Node.js` · `MongoDB` · `Vite` · `ESLint` · `Astro` · `Caddy` · `Docker` · `Kubernetes (kind, EKS)` · `AWS ECR` · `Terraform` · `Grafana k6` · `GitHub Actions`
 
+### [Payment Reconciliation Lab](https://github.com/SergioDavidFernandezVilla/payment-reconciliation-lab)
+
+Local batch reconciliation for synthetic orders and payments, with deterministic deduplication and an auditable Kafka offset window.
+- Processed **43,120 Kafka deliveries** for **20,000 synthetic orders** per run at a median **5,457 deliveries/s** across three local runs. Removed **3,920 duplicates** per run and passed **nine dbt data-quality tests**.
+- Verified PostgreSQL rollback after terminating the loader inside a day replacement. Rebuilt the report in **13.57 s** through Airflow and dbt, reconciled a late payment, and rejected conflicting duplicate payloads. [Method and raw results](https://github.com/SergioDavidFernandezVilla/payment-reconciliation-lab#recorded-local-benchmark).
+
+`Python` · `Apache Spark` · `PySpark` · `Apache Airflow` · `dbt` · `Apache Kafka` · `PostgreSQL` · `Docker Compose` · `GitHub Actions`
+
 ### [.NET Payments Ledger](https://github.com/SergioDavidFernandezVilla/dotnet-payments-ledger)
 
 Double-entry payment ledger with C#, ASP.NET Core, SQL Server and RabbitMQ.
