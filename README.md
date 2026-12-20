@@ -90,7 +90,9 @@ Rust REST API for document search with Tantivy and BM25.
 - Measured **0.874 nDCG@5** across 12 labeled synthetic queries and **1.004 ms median p95** across three local k6 runs at 20 virtual users.
 - Verified **5,001 indexed documents** and the latest acknowledged update across three forced process restarts. Median restart-to-verification took **511 ms**. [Benchmark method and raw results](https://github.com/SergioDavidFernandezVilla/rust-search-lab#local-benchmark)
 
-`Rust` · `Axum` · `Tokio` · `Tantivy` · `BM25` · `REST` · `Grafana k6` · `Docker` · `GitHub Actions`
+- **Local reranking:** Used PyTorch and LangChain to raise nDCG@5 from **0.570 to 0.770** and Recall@5 from **79.17% to 95.83%** across 12 synthetic queries. Hybrid search measured **164.877 ms p95** with two k6 virtual users. Confirmed BM25 fallback on all 12 queries after stopping the reranker. [Benchmark and raw results](https://github.com/SergioDavidFernandezVilla/rust-search-lab/blob/main/docs/reranker.md).
+
+`Rust` · `Axum` · `Tokio` · `Tantivy` · `BM25` · `REST` · `Grafana k6` · `Docker` · `GitHub Actions` · `Python` · `FastAPI` · `PyTorch` · `LangChain`
 
 ### [Incident Desk](https://github.com/SergioDavidFernandezVilla/incident-desk) — Offline incident tracking
 
