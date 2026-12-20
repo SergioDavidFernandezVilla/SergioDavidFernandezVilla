@@ -76,7 +76,7 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 
 `Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Kafka` · `River` · `Astro` · `Caddy` · `Docker` · `Kubernetes (Kind)` · `GitHub Actions`
 
-### Incident Desk
+### [Incident Desk](https://github.com/SergioDavidFernandezVilla/incident-desk)
 
 Offline incident tracking with React Native, JavaScript, SQLite and a Node.js REST API.
 - Synced **200/200 queued incidents** in **3.64 s median** across three localhost integration runs. Replaying the same operation across **100 concurrent HTTP requests** yielded one record and **99 recognized replays**.
