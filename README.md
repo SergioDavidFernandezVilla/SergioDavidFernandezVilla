@@ -76,6 +76,12 @@ Go service for ingesting payment webhooks into an append-only ledger with strict
 
 `Go` · `Java 21` · `Spring Boot` · `PostgreSQL 17` · `Kafka` · `River` · `Astro` · `Caddy` · `Docker` · `Kubernetes (Kind)` · `GitHub Actions`
 
+### [Rust Search Lab](https://github.com/SergioDavidFernandezVilla/rust-search-lab)
+
+Rust REST API for document search with Tantivy and BM25.
+- Measured **0.874 nDCG@5** across 12 labeled synthetic queries and **1.004 ms median p95** across three local k6 runs at 20 virtual users.
+- Verified **5,001 indexed documents** and the latest acknowledged update across three forced process restarts. Median restart-to-verification took **511 ms**. [Benchmark method and raw results](https://github.com/SergioDavidFernandezVilla/rust-search-lab#local-benchmark)
+
 ### [Incident Desk](https://github.com/SergioDavidFernandezVilla/incident-desk)
 
 Offline incident tracking with React Native, JavaScript, SQLite and a Node.js REST API.
